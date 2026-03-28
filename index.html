@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Design Studio | デザイン・ブランディング</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== ナビゲーション ========== -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo">Design Studio</a>
+      <nav class="nav__menu" id="navMenu">
+        <a href="#about"    class="nav__link">About</a>
+        <a href="#services" class="nav__link">Services</a>
+        <a href="#works"    class="nav__link">Works</a>
+        <a href="#contact"  class="nav__link">Contact</a>
+      </nav>
+      <!-- ハンバーガーボタン（スマホ用） -->
+      <button class="nav__burger" id="navBurger" aria-label="メニューを開く">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ========== ヒーローセクション ========== -->
+  <section class="hero" id="home">
+    <!-- 背景縦ラインパターン -->
+    <div class="hero__grid" aria-hidden="true"></div>
+
+    <!-- 2カラムレイアウト（左：タイトル、右：説明+CTA） -->
+    <div class="hero__content fade-up">
+      <!-- 左：大見出し -->
+      <div class="hero__left">
+        <p class="hero__eyebrow">Art &amp; Strategy, Combined.</p>
+        <h1 class="hero__title">
+          Design<br>
+          <span class="hero__title--accent">Moves</span><br>
+          Brands.
+        </h1>
+      </div>
+
+      <!-- 右：サブテキスト + CTA -->
+      <div class="hero__right">
+        <p class="hero__sub">
+          ビジュアルアイデンティティからブランド戦略まで、<br>
+          貴社の価値を最大限に引き出すデザインを提供します。
+        </p>
+        <div class="hero__cta">
+          <a href="#works"   class="btn btn--primary"><span>実績を見る</span></a>
+          <a href="#contact" class="btn btn--outline"><span>お問い合わせ</span></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- スクロールインジケーター -->
+    <div class="hero__scroll" aria-hidden="true">
+      <span class="hero__scroll-line"></span>
+      <span class="hero__scroll-text">Scroll</span>
+    </div>
+  </section>
+
+  <!-- ========== Aboutセクション ========== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about__inner">
+        <!-- 左：テキスト -->
+        <div class="about__text fade-up">
+          <p class="section-label">About Us</p>
+          <h2 class="section-title">ブランドの本質を、<br>デザインに宿す。</h2>
+          <p class="about__desc">
+            Design Studioは、戦略とクリエイティブを融合させた
+            デザイン・ブランディング専門のスタジオです。<br><br>
+            単なる「見た目」にとどまらず、ブランドが伝えたいメッセージや
+            価値観を深く理解した上で、視覚的な表現へと落とし込みます。
+            スタートアップから大企業まで、あらゆる規模のブランド構築を
+            サポートします。
+          </p>
+        </div>
+
+        <!-- 右：実績数字（ボーダーで区切るだけ） -->
+        <div class="about__stats fade-up">
+          <div class="stat">
+            <div><span class="stat__num" data-target="120">0</span><span class="stat__unit">+</span></div>
+            <p class="stat__label">プロジェクト実績</p>
+          </div>
+          <div class="stat">
+            <div><span class="stat__num" data-target="80">0</span><span class="stat__unit">+</span></div>
+            <p class="stat__label">クライアント数</p>
+          </div>
+          <div class="stat">
+            <div><span class="stat__num" data-target="8">0</span><span class="stat__unit">年</span></div>
+            <p class="stat__label">業界経験</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Servicesセクション ========== -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-header fade-up">
+        <p class="section-label">Services</p>
+        <h2 class="section-title">提供サービス</h2>
+      </div>
+
+      <!-- ボーダーで区切ったフラットグリッド -->
+      <div class="services__grid">
+
+        <div class="service-card fade-up">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <rect x="4" y="4" width="14" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/>
+              <rect x="22" y="4" width="14" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/>
+              <rect x="4" y="22" width="14" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="29" cy="29" r="7" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Brand Identity</h3>
+          <p class="service-card__desc">
+            ロゴ、カラー、タイポグラフィなど、
+            ブランドの核となるビジュアル要素を設計します。
+          </p>
+        </div>
+
+        <div class="service-card fade-up">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <rect x="4" y="8" width="32" height="22" rx="2" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M14 30l-2 6M26 30l2 6M10 36h20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M12 18l4 4 8-8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">UI / UX Design</h3>
+          <p class="service-card__desc">
+            ユーザー体験を最優先に考えた、
+            直感的で美しいデジタルインターフェースを制作します。
+          </p>
+        </div>
+
+        <div class="service-card fade-up">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M8 32L20 8l12 24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M12 24h16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Brand Strategy</h3>
+          <p class="service-card__desc">
+            市場調査・競合分析をもとに、
+            ブランドの方向性と差別化ポイントを策定します。
+          </p>
+        </div>
+
+        <div class="service-card fade-up">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <circle cx="20" cy="20" r="14" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M20 6C20 6 14 13 14 20s6 14 6 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M20 6c0 0 6 7 6 14s-6 14-6 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M6 20h28" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Web Design</h3>
+          <p class="service-card__desc">
+            ブランドの世界観を体現する、
+            モダンでパフォーマンスに優れたWebサイトを構築します。
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Worksセクション ========== -->
+  <section class="works section" id="works">
+    <div class="container">
+      <div class="section-header fade-up">
+        <p class="section-label">Works</p>
+        <h2 class="section-title">実績</h2>
+      </div>
+
+      <!-- 上段：2列（大きく） -->
+      <div class="works__grid">
+        <article class="work-card fade-up">
+          <div class="work-card__thumb">
+            <div class="work-card__thumb-inner" style="background: linear-gradient(135deg, #0d0d1a 0%, #1a1a3e 60%, #0f2460 100%);">
+              <span class="work-card__thumb-label">Brand Identity</span>
+            </div>
+          </div>
+          <div class="work-card__info">
+            <div>
+              <span class="work-card__tag">Branding</span>
+              <h3 class="work-card__title">Nexus Corp. リブランディング</h3>
+            </div>
+            <svg class="work-card__arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M4 16L16 4M16 4H7M16 4v9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </article>
+
+        <article class="work-card fade-up">
+          <div class="work-card__thumb">
+            <div class="work-card__thumb-inner" style="background: linear-gradient(135deg, #1a0533 0%, #3d1a6b 50%, #5a2fa0 100%);">
+              <span class="work-card__thumb-label">UI / UX</span>
+            </div>
+          </div>
+          <div class="work-card__info">
+            <div>
+              <span class="work-card__tag">UI / UX</span>
+              <h3 class="work-card__title">FinTechアプリ デザインシステム</h3>
+            </div>
+            <svg class="work-card__arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M4 16L16 4M16 4H7M16 4v9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </article>
+      </div>
+
+      <!-- 下段：3列 -->
+      <div class="works__grid--sub">
+        <article class="work-card fade-up" style="border-right: 1px solid var(--color-line);">
+          <div class="work-card__thumb">
+            <div class="work-card__thumb-inner" style="background: linear-gradient(135deg, #051a0f 0%, #0a3d26 50%, #0d5e40 100%);">
+              <span class="work-card__thumb-label">Web Design</span>
+            </div>
+          </div>
+          <div class="work-card__info">
+            <div>
+              <span class="work-card__tag">Web制作</span>
+              <h3 class="work-card__title">Green Energy サイト</h3>
+            </div>
+            <svg class="work-card__arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M4 16L16 4M16 4H7M16 4v9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </article>
+
+        <article class="work-card fade-up" style="border-right: 1px solid var(--color-line);">
+          <div class="work-card__thumb">
+            <div class="work-card__thumb-inner" style="background: linear-gradient(135deg, #1a1200 0%, #3d2d00 50%, #6a5000 100%);">
+              <span class="work-card__thumb-label">Brand Strategy</span>
+            </div>
+          </div>
+          <div class="work-card__info">
+            <div>
+              <span class="work-card__tag">ブランド戦略</span>
+              <h3 class="work-card__title">高級ホテルチェーン 戦略</h3>
+            </div>
+            <svg class="work-card__arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M4 16L16 4M16 4H7M16 4v9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </article>
+
+        <article class="work-card fade-up">
+          <div class="work-card__thumb">
+            <div class="work-card__thumb-inner" style="background: linear-gradient(135deg, #1a0010 0%, #4a003a 50%, #780060 100%);">
+              <span class="work-card__thumb-label">Identity</span>
+            </div>
+          </div>
+          <div class="work-card__info">
+            <div>
+              <span class="work-card__tag">Branding</span>
+              <h3 class="work-card__title">スタートアップ アイデンティティ</h3>
+            </div>
+            <svg class="work-card__arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M4 16L16 4M16 4H7M16 4v9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </article>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== Contactセクション ========== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact__inner">
+        <!-- 左：テキスト -->
+        <div class="contact__text fade-up">
+          <p class="section-label">Contact</p>
+          <h2 class="section-title">プロジェクトについて<br>お気軽にご相談ください。</h2>
+          <p class="contact__desc">
+            新しいブランドの立ち上げ、既存ブランドの刷新、
+            Webサイトのリニューアルなど、どんなご相談でもお受けします。
+          </p>
+          <div class="contact__info">
+            <p>info@designstudio.jp</p>
+            <p>03-0000-0000</p>
+          </div>
+        </div>
+
+        <!-- 右：フォーム（ボーダー区切りスタイル） -->
+        <form class="contact__form fade-up" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="formName">お名前</label>
+            <input type="text" id="formName" name="name" placeholder="山田 太郎" required>
+          </div>
+          <div class="form-group">
+            <label for="formEmail">メールアドレス</label>
+            <input type="email" id="formEmail" name="email" placeholder="example@mail.com" required>
+          </div>
+          <div class="form-group">
+            <label for="formMessage">メッセージ</label>
+            <textarea id="formMessage" name="message" rows="5" placeholder="ご相談内容をご記入ください" required></textarea>
+          </div>
+          <div class="form-submit">
+            <button type="submit" class="btn btn--primary"><span>送信する</span></button>
+          </div>
+          <p class="form-success" id="formSuccess">送信しました。ありがとうございます！</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== フッター ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <p class="footer__logo">Design Studio</p>
+        <p class="footer__copy">© 2025 Design Studio. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== チャットボット ========== -->
+  <div class="chatbot" id="chatbot">
+    <!-- 開閉ボタン -->
+    <button class="chatbot__toggle" id="chatbotToggle" aria-label="チャットを開く">
+      <svg class="chatbot__icon chatbot__icon--open" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <svg class="chatbot__icon chatbot__icon--close" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+
+    <!-- チャットウィンドウ -->
+    <div class="chatbot__window" id="chatbotWindow" aria-live="polite">
+      <div class="chatbot__header">
+        <div class="chatbot__header-dot"></div>
+        <span>Design Studio サポート</span>
+      </div>
+      <div class="chatbot__messages" id="chatbotMessages"></div>
+      <div class="chatbot__input-area">
+        <input
+          type="text"
+          class="chatbot__input"
+          id="chatbotInput"
+          placeholder="メッセージを入力..."
+          autocomplete="off"
+        >
+        <button class="chatbot__send" id="chatbotSend" aria-label="送信">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
